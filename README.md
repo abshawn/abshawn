@@ -1,16 +1,4 @@
 
-
-\<p align="center">
-&#x20; \<h1>Hi, I'm Shawn · 南哥 👋\</h1>
-&#x20; \<b>Independent Builder · AI Explorer · Lifelong Learner\</b>
-\</p>
-
-\<p align="center">   用 AI 把想法变成现实。 \</p>
-
-\<p align="center">   \<a href="[https://ursb.me/blog](https://ursb.me/blog)">Blog\</a> ·   \<a href="[https://github.com/abshawn](https://github.com/abshawn)">GitHub\</a> \</p>
-
----
-
 ## About Me · 关于我
 
 你好，我是 Shawn，也可以叫我南哥。
