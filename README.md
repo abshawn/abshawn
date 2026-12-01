@@ -71,10 +71,10 @@
 
 我相信，过去学会的是如何把事情做好，接下来更重要的是学会选择值得做的事情。
 
-## Find Me · 找到我
 
-- 🌐 Blog: [ursb.me/blog](https://ursb.me/blog)
+## Find Me · 找到我
 - 💻 GitHub: [@abshawn](https://github.com/abshawn)
+- 📺 Bilibili: [南哥的 B 站主页](https://space.bilibili.com/178099724)
 
 ---
 
