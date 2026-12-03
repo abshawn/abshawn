@@ -17,20 +17,17 @@
 
 ### 📰 群读 · WeChat Group Reader
 
-\<p align="center">   \<a href="[https://github.com/abshawn/wechat-group-reader](https://github.com/abshawn/wechat-group-reader)">     \<img src="assets/wechat-group-reader.png" width="100%" alt="WeChat Group Reader Preview" />   \</a> \</p>
-
 **把微信群里的学习内容，变成舒服的本地阅读体验。**
 
 微信群里有很多值得反复阅读的讨论，但消息不断刷新，查找内容和回顾上下文并不方便。
 
-群读是一个开源 Skill，可以把微信群里散落的消息整理成更有结构、更适合阅读的本地页面。
+群读可以把微信群里散落的消息整理成更有结构、更适合阅读的本地页面。
 
 - 整理微信群聊天信息
 - 浏览消息、查看讨论上下文
 - 将值得反复阅读的内容加入阅读列表
 - 本地处理、本地展示
 
-[View Project →](https://github.com/abshawn/wechat-group-reader)
 
 ### 📚 荐书 · Book Picks
 
