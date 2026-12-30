@@ -29,17 +29,24 @@
 - 本地处理、本地展示
 
 
-### 📚 荐书 · Book Picks
+### 📚 荐书 · BookRecs
 
-\<p align="center">
-&#x20; \<img src="assets/book-picks.png" width="100%" alt="Book Picks Preview" />
-\</p>
+**把一本好书推荐给具体的人，留下属于你们的读书故事。**
 
-**让好书更容易被发现。**
+[🌐 在线体验](https://abshawn.github.io/bookRecs/) · [💻 开源仓库](https://github.com/abshawn/bookRecs) · 免费 · 无需注册
 
-一个围绕书籍推荐和阅读发现展开的项目，探索如何让推荐、发现和阅读形成更好的连接。
+<p align="center">
+  <a href="https://abshawn.github.io/bookRecs/"><img src="https://raw.githubusercontent.com/abshawn/bookRecs/main/docs/images/recommendation-demo.jpg" width="340" alt="BookRecs actual recommendation card example" /></a>
+</p>
 
-\<sub>Currently in development · 持续建设中\</sub>
+这个项目来自一个简单的想法：读完一本书，不只记录读了什么，更要留下**为什么想把它推荐给某个具体的人**。积累人与书之间的故事，而不是积累图书数据。
+
+- **找书更轻松**：PC 截图直接粘贴、手机相册上传，浏览器本地 OCR 识别书目信息并建议书封裁切。
+- **荐书更真诚**：自己写推荐理由和思考题，生成三种风格的高清荐书卡，支持可选二维码和分享文案。
+- **故事可沉淀**：按每次荐书独立记录日期、对象和理由，同一本书在不同人生阶段可以留下不同故事。
+- **本地优先、隐私自主**：档案仅保存在浏览器，支持 JSON 备份、复制粘贴迁移和增量合并，不覆盖原有记录。
+
+<sub>Live · 已上线，持续迭代 · React / TypeScript / Vite / Tesseract.js / MIT</sub>
 
 ## What I Explore · 我关注的方向
 
