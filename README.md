@@ -65,8 +65,13 @@
 
 
 ## Find Me · 找到我
-- 💻 GitHub: [@abshawn](https://github.com/abshawn)
-- 📺 Bilibili: [南哥的 B 站主页](https://space.bilibili.com/178099724)
+- 💻 GitHub：[@abshawn](https://github.com/abshawn)
+- 📺 B 站：[张南_Shawn](https://space.bilibili.com/178099724)
+- 💬 微信公众号：提问之美
+- 🎬 微信视频号：学习之美
+- 🎵 抖音：张南_Shawn
+- 📕 小红书：每天之美
+- ▶️ YouTube：链接待补充
 
 ---
 
