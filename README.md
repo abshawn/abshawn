@@ -81,8 +81,8 @@ This is where I share my projects, hands-on experiments, and reflections along t
 - 📺 B 站：[张南_Shawn](https://space.bilibili.com/178099724)
 - 💬 微信公众号：提问之美
 - 🎬 微信视频号：学习之美
-- 🎵 抖音：张南_Shawn
-- 📕 小红书：每天之美
+- 🎵 抖音：[张南_Shawn](https://v.douyin.com/foVb77PPd4A/)
+- 📕 小红书：[每天之美](https://xhslink.com/o/AJ9BzVNiD6y)
 - ▶️ YouTube：[南哥 shawn（@zhangnanok1）](https://www.youtube.com/@zhangnanok1)
 
 ---
