@@ -13,6 +13,18 @@
 
 这里记录我的项目、实践，以及一路上的思考。
 
+### English
+
+Hi, I'm Shawn.
+
+I used to be a software engineer and spent a decade working at major tech companies. These days, I spend more time pursuing what interests me: exploring AI, building open-source projects, and learning how to learn and think better.
+
+I believe AI can be more than a chat tool. It can help ordinary people learn, create, and solve real problems.
+
+I enjoy starting with a real problem and using AI to turn an idea into something genuinely useful.
+
+This is where I share my projects, hands-on experiments, and reflections along the way.
+
 ## Featured Projects · 代表项目
 
 ### 📰 群读 · WeChat Group Reader
